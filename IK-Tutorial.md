@@ -9,4 +9,4 @@
 5. Playモードに入る．
 6. Local CameraRig (Simple)に含まれるGameObjectを移動させることで，アバタの動作が生成されることを確認する．
 
-上記のようなHumanoid Mapped Pose (FinalIK)を複数生成し，それらを `PoseMixer` で融合することで，IKが適用されたアバタの動作を融合できます．
+上記のようなHumanoid Mapped Pose (FinalIK)を複数生成し，それらを `PoseMixer.Poses` に追加することで，IKが適用されたアバタの動作を融合できます．
