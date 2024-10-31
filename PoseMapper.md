@@ -1,5 +1,6 @@
 `PoseMapper` は `ICameraRig` に格納された `TrackerType` と `Transform` の組の情報を元に `Pose` に値を代入することで，アバタの動作を生成する抽象クラスです．
 具体的な動作生成の処理は継承クラスが行います．
+各 `PoseMapper` は動作を生成する身体部位が重複しない限り，同一の `Pose` コンポーネントに対して重ね掛けすることができます（例えば `VRIKMapper` と `OVRHandMapper` は重ね掛け可能）．
 
 # 主な継承クラス
 ## `VRIKMapper`
