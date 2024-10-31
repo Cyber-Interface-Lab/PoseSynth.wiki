@@ -10,3 +10,12 @@
 6. Local CameraRig (Simple)に含まれるGameObjectを移動させることで，アバタの動作が生成されることを確認する．
 
 上記のようなHumanoid Mapped Pose (FinalIK)を複数生成し，それらを `PoseMixer.Poses` に追加することで，IKが適用されたアバタの動作を融合できます．
+
+```mermaid
+graph LR
+LocalCameraRig -->|4.で指定| VRIKMapper -->|出力| Pose
+
+Pose(("Pose"))
+VRIKMapper["VRIKMapper"]
+LocalCameraRig("Local CameraRig")
+```
