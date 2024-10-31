@@ -1,3 +1,2 @@
 # Tutorials
-- [Basic Tutorial](Basic Tutorial)
-- [IK Tutorial](IK Tutorial)
+- [Basic Tutorial](https://github.com/Cyber-Interface-Lab/PoseSynth/wiki/BasicTutorial)
