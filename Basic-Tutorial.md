@@ -1,4 +1,4 @@
-PoseSynthを用いた融合身体の実装の基本について、step-by-stepで説明する（VRもマルチプレイも使用しない）．
+PoseSynthを用いた融合身体の実装の基本について、step-by-stepで説明します．
 
 0. 新しいSceneを作成し，床オブジェクト等の追加してバーチャル環境を作成する．
 1. Prefabs/Humanoid Pose.prefabを3つSceneに配置する（以下A，B，C）．
