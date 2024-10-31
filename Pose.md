@@ -23,11 +23,11 @@
 
 1. アバタの一番上のGameObjectに `Pose` コンポーネントをアタッチする．
 2. `Pose` コンポーネントに対し，
-  a. `Pose.RootBone` となる `Transform` を指定する．<br>
+    - `Pose.RootBone` となる `Transform` を指定する．<br>
      ヒューマノイドアバタなら1つ下のGameObjectの `Transform` を指定する．<br>
      それ以外のアバタなら一番上のGameObjectの `Transform` を指定する．
-  b. `Pose.BoneGroups` にグループを作成する．
-  c. 作成したグループの `Label` を設定する．
-  d. 作成したグループの `MasterWeight` を1にする．
-  e. 作成したグループの `Bones` に適切な `Transform` を追加する．
-3. アバタの一番上のGameObjectをPrefabにする．
+    - `Pose.BoneGroups` にグループを作成する．
+      - `Label` を設定する．
+      - `MasterWeight` を1にする．
+      - `Bones` に適切な `Transform` を追加する．
+3. アバタの一番上のGameObjectを選択しPrefabにする．
