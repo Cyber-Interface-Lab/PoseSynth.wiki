@@ -1,4 +1,4 @@
-アバタに逆運動学（Inverse Kinematics，IK）を適用する方法について，step-by-stepで説明する．
+アバタに逆運動学（Inverse Kinematics，IK）を適用する方法について，step-by-stepで説明します．
 
 1. Prefabs/Local CameraRig (Simple).prefabをScene上に配置する．
 2. LocalCameraRig (Simple)に `SimpleLocalCameraRig` コンポーネントがアタッチされていることを確認する．
@@ -9,4 +9,4 @@
 5. Playモードに入る．
 6. Local CameraRig (Simple)に含まれるGameObjectを移動させることで，アバタの動作が生成されることを確認する．
 
-上記のようなHumanoid Mapped Pose (FinalIK)を複数生成し，それらを `PoseMixer` で融合することで，IKが適用されたアバタの動作を融合できる．
+上記のようなHumanoid Mapped Pose (FinalIK)を複数生成し，それらを `PoseMixer` で融合することで，IKが適用されたアバタの動作を融合できます．
