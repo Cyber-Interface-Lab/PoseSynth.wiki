@@ -28,3 +28,5 @@ subgraph LocalCameraRig
 end
 VRIKMapper["アバタの動作生成用クラス"]
 ```
+
+新しい `TrackerType` を追加して使用することも可能です．
