@@ -1,5 +1,5 @@
 各VR用パッケージ（Oculus IntegrationやXR Interaction Toolkit）等はトラッキングしたHMDやトラッカの位置・姿勢をCameraRigというゲームオブジェクト群の `Transform` に代入する機能を持ちます．
-CameraRigの構造はVR用パッケージにより異なりますが，PoseSynthはこれらのCameraRigの `Transform` に固有の番号（ `enum TrackerType` ）を与え，アバタの動作生成等，これ以降のPoseSynthの全ての処理で `TrackerType` を介してCameraRigの `Transform` にアクセスします．
+CameraRigの構造はVR用パッケージにより異なりますが，PoseSynthはこれらのCameraRigの `Transform` に固有の番号（ `enum TrackerType` ）を対応させ，アバタの動作生成等，これ以降のPoseSynthの全ての処理で `TrackerType` を介してCameraRigの `Transform` にアクセスします．
 そのため，PoseSynthはVR用パッケージの種類に依存せず使用できます．
 
 ```mermaid
