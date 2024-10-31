@@ -11,3 +11,16 @@ PoseSynthを用いた融合身体の実装の基本について、step-by-step�
    GUIのスライダの仕様は上記 `PoseMixer.MixedBoneGroups` のスライダと同様である．
 7. AとBの関節の姿勢をSceneビューやInspectorビュー等で変更すると，Cの関節の姿勢も変更されることを確認する．
 8. GUIのスライダを操作するとCの関節の姿勢が変更されることを確認する．
+
+```mermaid
+graph LR
+PoseA -->|3.で入力として追加| PoseMixer
+PoseB -->|3.で入力として追加| PoseMixer
+PoseMixer -->|出力| PoseC
+
+
+PoseA(("Pose A"))
+PoseB(("Pose B"))
+PoseC(("Pose C"))
+PoseMixer["PoseMixer"]
+```
