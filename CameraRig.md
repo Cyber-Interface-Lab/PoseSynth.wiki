@@ -19,9 +19,9 @@ subgraph LocalCameraRig
   HMD("HMD Transform")
   LeftHand("Left Hand Transform")
   RightHand("Right Hand Transform")
-  HeadIKTarget("bind: HeadIKTarget")
-  HandLeftIKTarget("bind: HandLeftIKTarget")
-  HandRightIKTarget("bind: HandRightIKTarget")
+  HeadIKTarget("TrackerType.HeadIKTarget")
+  HandLeftIKTarget("TrackerType.HandLeftIKTarget")
+  HandRightIKTarget("TrackerType.HandRightIKTarget")
 end
 VRIKMapper["アバタの動作生成用クラス"]
 ```
